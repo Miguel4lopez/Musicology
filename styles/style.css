@@ -1,0 +1,326 @@
+*{
+	font-family: Arial, Helvetica, sans-serif;
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+	user-select: none;
+}
+body{
+	background: rgb(241, 239, 239) ;
+}
+/* Inicio header */
+header{
+	display: flex;
+	align-items: center;
+	width: 100%;
+	background-color: rgb(45, 42, 42);
+}
+.menu{
+	display: flex;
+	width: 100%;
+	padding: 1%;
+	align-items: center;
+}
+.logo{
+	margin-left: 3%;
+}
+.buscar{
+	margin-left: 81%;
+}
+/* fin header */
+
+/*Inicio Seccion 1*/
+.fondo{
+  display: flex;
+  align-items: end;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  min-height: 100vh;
+  background-image: url(../assets/images/background.png);
+  background-repeat: no-repeat;
+  background-size: cover;     
+  background-position: center; 
+}
+.txl{
+	font-family: "Oswald";
+	box-sizing: border-box;
+	padding: 4%;
+	height: 73%;
+	width: 50%;
+}
+.music{
+	color: white;
+	font-size: 440%;
+}
+.lor{
+	color: white;
+	font-size: 220%;
+	margin-bottom: 5%;
+}
+.btn-register {
+  background-color: #ff6600;
+  color: #fff;                
+  padding: 14px 28px;
+  font-size: 1em;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-register:hover {
+	background-color: #e65c00;
+	transform: scale(1.05);
+}
+/*Inicio Seccion 2*/
+.dance-tour {
+	background-color: #ff6600;
+	color: white;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.tour-header h2 {
+  font-size: 2.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.tour-header p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.tour-cards {
+	display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.tour-card {
+	width: 300px;
+}
+
+.tour-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.tour-card h3 {
+  font-size: 1.3em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.tour-card p {
+	font-size: 0.95em;
+	line-height: 1.5;
+}
+/*Inicio Seccion 3*/
+.pricing {
+	background-color: #111;
+  color: white;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.pricing-header h2 {
+	font-size: 2.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.pricing-header p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background-color: #ff6600;
+  color: white;
+  width: 300px;
+  height: 350px;
+  padding: 30px 20px;
+  padding-top: 50px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.pricing-card img {
+  width: 60px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+.pricing-card h3 {
+  font-size: 1.4em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.pricing-card p {
+  font-size: 0.95em;
+  margin-bottom: 60px;
+}
+
+.price {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: white;
+}
+.ppp{
+	height: 31px;
+	background: #111;
+}
+/*Footer*/
+.site-footer {
+  background-color: #ff6600; 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.95em;
+  font-weight: 500;
+}
+
+@media (max-width: 1279px) {
+  .txl {
+    width: 70%;
+  }
+
+  .tour-cards, .pricing-cards {
+    gap: 20px;
+  }
+
+  .tour-card, .pricing-card {
+    width: 250px;
+  }
+
+  .music {
+    font-size: 3em;
+  }
+  .fondo {
+    min-height: 80vh;
+    background-position: center top;
+  }
+
+  .lor {
+    font-size: 1.4em;
+  }
+}
+@media (max-width: 920px) {
+  .txl {
+    width: 100%;
+    text-align: center;
+    height: auto;
+  }
+  .fondo {
+    min-height: auto;
+    padding: 60px 20px; 
+    background-position: top;
+  }
+
+  .tour-cards, .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .tour-card, .pricing-card {
+    width: 80%;
+    max-width: 350px;
+  }
+
+  .music {
+    font-size: 2.4em;
+  }
+
+  .lor {
+    font-size: 1.2em;
+  }
+}
+@media (max-width: 768px) {
+  .fondo {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+    background-position: center top;
+  }  
+
+  .txl {
+    padding: 20px;
+  }
+
+  .btn-register {
+    padding: 12px 20px;
+    font-size: 0.9em;
+  }
+
+  .music {
+    font-size: 2em;
+  }
+
+  .lor {
+    font-size: 1em;
+  }
+
+  .tour-card, .pricing-card {
+    width: 95%;
+  }
+}
+@media (max-width: 480px) {
+  header .menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .fondo {
+    padding: 30px 10px;
+    background-position: top;
+  }
+
+  .logo, .buscar {
+    margin: 0;
+  }
+
+  .btn-register {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.85em;
+  }
+
+  .music {
+    font-size: 1.6em;
+  }
+
+  .lor {
+    font-size: 0.9em;
+  }
+
+  .tour-card, .pricing-card {
+    width: 100%;
+  }
+}
